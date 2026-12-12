@@ -22,6 +22,7 @@ While the fields of technology and dance have historically not often intersected
 |-----------------|-----------------|-----------------|-----------------|
 | Luis Zerkowski  | Graph Neural Network  | [Repo Link](https://github.com/humanai-foundation/ChoreoAI/tree/main/ChoreoAI_Duet_ChorAIgraphy_Luis_Zerkowski) | [Blog Post](https://medium.com/@luisvz)
 | Zixuan Wang  | Transformer and VAE  | [Repo Link](https://github.com/humanai-foundation/ChoreoAI/tree/main/ChoreoAI_Zixuan_Wang)  | [Blog Post](https://wang-zixuan.github.io/posts/2024/gsoc_2024)
+
 ## Environment Setup
 
 ChoreoAI contains two independent implementations: a Graph Neural Network (GNN) implementation and a Transformer/VAE implementation. Each has its own dependencies and setup instructions.
@@ -35,7 +36,7 @@ ChoreoAI contains two independent implementations: a Graph Neural Network (GNN) 
 
 ### 2. Transformer and VAE (Zixuan Wang)
 
-- Pose extraction setup: [Installation Guide](ChoreoAI_Zixuan_Wang/pose_extraction/INSTALL.md)
+-  AlphaPose setup (Perlmutter): [Installation Guide](ChoreoAI_Zixuan_Wang/pose_extraction/INSTALL.md)
 
 Refer to the respective implementation directories for their code and additional documentation. The two implementations may require different dependencies.
 
